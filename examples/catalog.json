@@ -1,0 +1,21 @@
+{
+  "_note": "Starter catalog. Built-in skills are listed by name and a short description only. They have not been scanned, so their safety score is capped until their full SKILL.md is added with --scan.",
+  "skills": [
+    {"id": "pdf", "title": "PDF", "description": "Read, extract text and tables, merge, split, rotate, fill forms, create and OCR PDF files.", "tags": ["pdf", "extract", "merge", "split", "form", "ocr", "table"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "pdf-reading", "title": "PDF reading", "description": "Inspect and extract content from existing PDFs: text, tables, images, form fields and page previews.", "tags": ["pdf", "read", "extract", "table", "image"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "docx", "title": "Word documents", "description": "Create, read and edit Word .docx files, including tracked changes, comments and templates.", "tags": ["word", "docx", "document", "edit", "template"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "xlsx", "title": "Excel spreadsheets", "description": "Create, read, edit and analyse Excel spreadsheets with formulas, formatting and charts.", "tags": ["excel", "xlsx", "spreadsheet", "chart", "formula", "table"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "pptx", "title": "PowerPoint decks", "description": "Create, read and edit PowerPoint .pptx decks, layouts and speaker notes.", "tags": ["powerpoint", "pptx", "slides", "presentation"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "docs", "title": "Docs", "description": "Create editable shared documents for reports, plans, letters and other writing to keep.", "tags": ["document", "report", "letter", "write"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "dataviz", "title": "Data visualization", "description": "Build accessible charts and dashboards with a validated colour palette.", "tags": ["chart", "graph", "dashboard", "visualize", "plot"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "frontend-design", "title": "Frontend design", "description": "Distinctive, intentional UI and web design with considered typography and layout.", "tags": ["ui", "website", "frontend", "design", "landing page"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "file-reading", "title": "File reading", "description": "Read uploaded files of many types and route each one to the right tool.", "tags": ["file", "read", "upload", "csv", "json"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "deep-research", "title": "Deep research", "description": "Research a topic across many sources and write a synthesized report.", "tags": ["research", "compare", "report", "sources", "analysis"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "google-workspace", "title": "Google Workspace", "description": "Create and change Google Docs, Sheets and Slides in Google Drive.", "tags": ["google", "drive", "docs", "sheets", "slides"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "chrome-browser", "title": "Chrome browser", "description": "Act in the user's own Chrome browser, using their existing sign-ins.", "tags": ["browser", "chrome", "website", "click", "login", "form"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "built-in-browser", "title": "Built-in browser", "description": "Browse and act on websites in the Claude desktop app's built-in browser pane.", "tags": ["browser", "website", "click", "form", "login"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "computer-use", "title": "Computer use", "description": "Control native desktop apps on the user's computer with screenshots, clicks and typing.", "tags": ["desktop", "app", "screen", "click", "automate"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "skill-creator", "title": "Skill creator", "description": "Create, test and improve Claude skills.", "tags": ["skill", "create", "improve", "test"], "source": "built-in", "install": {"kind": "builtin"}},
+    {"id": "video-making", "title": "Video making", "description": "Make short videos from a brief.", "tags": ["video", "animation", "film", "create"], "source": "built-in", "install": {"kind": "builtin"}}
+  ]
+}
